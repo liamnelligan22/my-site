@@ -1,6 +1,4 @@
 import { GitHubIcon, LinkedInIcon, MailIcon, LinkCard } from './components.jsx'
-import Calculator from './Calculator.jsx'
-import Map from './Map.jsx'
 import photo from './Photo.jfif'
 
 export default function App() {
@@ -56,23 +54,6 @@ export default function App() {
           </div>
         </section>
 
-        <section aria-labelledby="map-heading" className="px-6 py-14">
-          <div className="mx-auto max-w-2xl">
-            <h2 id="map-heading" className="mb-4 text-xs font-semibold uppercase tracking-widest text-slate-400">
-              Locations
-            </h2>
-            <Map />
-          </div>
-        </section>
-
-        <section aria-labelledby="calculator-heading" className="px-6 py-14">
-          <div className="mx-auto max-w-2xl">
-            <h2 id="calculator-heading" className="mb-4 text-xs font-semibold uppercase tracking-widest text-slate-400">
-              Calculator
-            </h2>
-            <Calculator />
-          </div>
-        </section>
 
       </main>
     </>

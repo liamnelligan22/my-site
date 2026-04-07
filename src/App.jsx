@@ -15,7 +15,6 @@ export default function App() {
         <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-5xl">
           Liam Nelligan
         </h1>
-        <p className="mt-3 text-lg font-light text-slate-400">Aspiring artist...</p>
       </header>
 
       <main className="divide-y divide-slate-100">
